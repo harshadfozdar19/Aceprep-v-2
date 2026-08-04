@@ -24,3 +24,17 @@ Copy the example environment files you add in the next step into `client/.env` a
 - Frontend: Vercel using `client/vercel.json`
 - Backend: Render using `render.yaml`
 - Database: MongoDB Atlas free tier
+
+
+
+
+
+
+
+
+
+
+
+
+
+GEMINI_API_KEY="AQ.Ab8RN6IryrZ7gNozFgKJWBWf6-VifmMN0EpN01k74BbSFUsqLA"
